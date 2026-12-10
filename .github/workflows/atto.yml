@@ -2,8 +2,8 @@ name: Quark Daily Sign
 
 on:
   schedule:
-    - cron: '03 02 * * *'
-    - cron: '22 16 * * *'
+    - cron: '01 02 * * *'
+    - cron: '21 16 * * *'
   workflow_dispatch: {}
 
 jobs:
